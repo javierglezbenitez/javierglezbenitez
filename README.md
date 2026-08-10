@@ -17,15 +17,14 @@ Graduado en **Ciencia e Ingeniería de Datos** por la ULPGC, con especial inter�
 ---
 
 ## 🚀 Proyectos destacados
-
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
 | [🗺️ TFG — Clustering Geoespacial](https://github.com/javierglezbenitez/PROYECTO_TFG) | Sistema de recomendación turística con LLM + clustering geoespacial | Python, QGIS, NLP, LLM, DBSCAN |
+| [🅿️ SpotWatch](https://github.com/javierglezbenitez/spotwatch) | Detección en tiempo real de plazas de parking libres/ocupadas con OpenCV | Python, OpenCV, NumPy |
 | [🤖 Pádel AI Agent](https://github.com/javierglezbenitez/PADLE-AGENT) | Agente conversacional para gestión de reservas vía Telegram | Python, MCP, LLM, Telegram API |
 | [☁️ AWS Cloud App](https://github.com/javierglezbenitez/AirRoutes_TSCD) | Aplicación Java completamente desplegada en AWS | Java, EC2, S3, Spring |
 | [🧬 Redes Neuronales](https://github.com/jorgegonzalezbenitez/Aprendizaje-Automatico) | CNN, U-Net y arquitecturas Encoder-Decoder para segmentación de imágenes | Python, TensorFlow, CNN, U-Net |
 | [📚 Big Data Pipeline](https://github.com/javierglezbenitez/BigDataProject) | Arquitectura distribuida para procesamiento y análisis de texto | Java, API REST, Big Data |
-
 ---
 
 ## 🛠️ Stack
