@@ -25,6 +25,7 @@ Graduado en **Ciencia e Ingeniería de Datos** por la ULPGC, con especial inter�
 | [☁️ AWS Cloud App](https://github.com/javierglezbenitez/AirRoutes_TSCD) | Aplicación Java completamente desplegada en AWS | Java, EC2, S3, Spring |
 | [🧬 Redes Neuronales](https://github.com/jorgegonzalezbenitez/Aprendizaje-Automatico) | CNN, U-Net y arquitecturas Encoder-Decoder para segmentación de imágenes | Python, TensorFlow, CNN, U-Net |
 | [📚 Big Data Pipeline](https://github.com/javierglezbenitez/BigDataProject) | Arquitectura distribuida para procesamiento y análisis de texto | Java, API REST, Big Data |
+| [📊 Employability Study](https://github.com/javierglezbenitez/Employability-Study-of-Junior-Profiles) | Análisis de qué factores marcan la diferencia entre estar empleado o no como junior en tech | R, dplyr, ggplot2 |
 ---
 
 ## 🛠️ Stack
