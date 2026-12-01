@@ -63,14 +63,6 @@ Graduado en **Ciencia e Ingeniería de Datos** por la ULPGC, con especial inter�
 - 🏅 AWS Academy Graduate — Cloud Architecting — *Amazon Web Services*
 - 🏅 Google Cybersecurity Professional Certificate — *Google*
 
----
-
-## 📊 GitHub Stats
-
-![Javier's GitHub stats](https://github-readme-stats.vercel.app/api?username=javierglezbenitez&show_icons=true&theme=default&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=javierglezbenitez&layout=compact&hide_border=true)
-
----
 
 <p align="center">
   <a href="mailto:javierglezbenitez@gmail.com">📬 Email</a> ·
